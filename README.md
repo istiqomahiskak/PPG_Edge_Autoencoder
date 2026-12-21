@@ -81,7 +81,7 @@ The mobile model combines a local residual CNN branch and a global Transformer b
 
 **3. Arrhythmia classification**
 
-Two workflows analyze saved recordings:
+The arrhythmia classification models were developed by **Cheryl Angelica** and integrated into PulseWear AI for analysis of saved recordings. Two inference workflows are supported:
 
 - PPG-only inference from reconstructed PPG.
 - Late-fusion inference from reconstructed PPG and AI-generated ECG.
@@ -177,9 +177,14 @@ Evaluation covers PPG reconstruction fidelity (Pearson correlation, MAE, RMSE), 
 - A generated ECG is an approximation of cardiac electrical activity inferred from PPG; its accuracy and clinical utility require independent validation.
 - This project is a research and educational prototype. It is not intended for clinical diagnosis, treatment decisions, or emergency monitoring.
 
-## Author
+## Contributors
 
 **Istiqomah, S.T., M.Sc.**  
-Frontiers of AIoT – Final Project  
+PPG autoencoder, edge firmware, ECG generation, mobile application, and end-to-end system integration.  
 GitHub: [@istiqomahiskak](https://github.com/istiqomahiskak)
+
+**Cheryl Angelica**  
+Arrhythmia classification model development (PPG-only and PPG–ECG fusion).
+
+Frontiers of AIoT – Final Project
 
