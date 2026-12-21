@@ -1,0 +1,5 @@
+variant,path,size_bytes,flex_required,keras_tflite_mean_abs_diff,keras_tflite_max_abs_diff_per_window,tflite_median_invoke_ms,tflite_p95_invoke_ms
+float32,/Volumes/Midasforce Exte/S3/First Semester/FAIOT/PPG_Edge_Autoencoder/03_Models/tflite/ppg_to_ecg_21_dual_cross_w1024_float32.tflite,741920,False,1.8584618525589272e-07,3.7421796150738373e-07,1.8979169999511214,2.07494115065856
+dynamic,/Volumes/Midasforce Exte/S3/First Semester/FAIOT/PPG_Edge_Autoencoder/03_Models/tflite/ppg_to_ecg_21_dual_cross_w1024_dynamic.tflite,309704,False,0.007978123302261034,0.02704041451215744,1.6436039995824103,1.7295169501267083
+float16,/Volumes/Midasforce Exte/S3/First Semester/FAIOT/PPG_Edge_Autoencoder/03_Models/tflite/ppg_to_ecg_21_dual_cross_w1024_float16.tflite,437088,False,0.00041738003346836194,0.0006134546711109579,1.9153545008521178,2.0604732495485223
+full_int8,/Volumes/Midasforce Exte/S3/First Semester/FAIOT/PPG_Edge_Autoencoder/03_Models/tflite/ppg_to_ecg_21_dual_cross_w1024_full_int8.tflite,317488,False,0.03373461674588422,0.07258299738168716,3.6413544994502445,3.7664624999706575

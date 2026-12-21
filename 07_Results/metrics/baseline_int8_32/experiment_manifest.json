@@ -1,0 +1,20 @@
+{
+  "run_id": "baseline_int8_32",
+  "fs": 125,
+  "window": 125,
+  "latent_shape": [
+    1,
+    8,
+    4
+  ],
+  "latent_bytes": 32,
+  "packet_bytes": 52,
+  "compression_ratio_int16": 4.8076923076923075,
+  "seed": 600,
+  "split_sha256": "bce1cf95cd5ec6a35c76db97668faad23eeb9b91a082fe8f615a8ab52081793c",
+  "encoder_params": 11228,
+  "decoder_params": 7529,
+  "epochs": 50,
+  "batch_size": 128,
+  "warning": "Latent fake quantization only; preprocessed PPG; hardware and MAX30102 domain validation pending."
+}

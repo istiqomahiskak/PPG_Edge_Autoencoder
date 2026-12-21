@@ -1,0 +1,9 @@
+{
+  "first_context_s": 8.192,
+  "hop_s": 1.0,
+  "inference_median_ms": 43.81922900029167,
+  "inference_p95_ms": 49.60500414917988,
+  "boundary_abs_jump_mean": 0.35691663888948305,
+  "window_count": 22,
+  "runtime": "Python + Keras host only"
+}

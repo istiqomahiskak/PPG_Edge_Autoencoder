@@ -1,0 +1,19 @@
+{
+  "fs": 125,
+  "window": 125,
+  "latent_shape": [
+    1,
+    2,
+    1
+  ],
+  "input_scale": 0.021571366116404533,
+  "input_zero_point": -14,
+  "output_scale": 0.0078125,
+  "output_zero_point": 0,
+  "packet_bytes": 22,
+  "magic": "PPG2",
+  "byte_order": "little",
+  "std_floor": 0.0001,
+  "encoder_sha256": "40fd6736c963a56785159502826dd9ea2f037593270d3c8769612a3108ce1e56",
+  "decoder_sha256": "50ebbc9cae1d23384568ad1a4301a365804874a0aeb075ce0702415eaf7e070b"
+}

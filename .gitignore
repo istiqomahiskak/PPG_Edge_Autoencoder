@@ -1,0 +1,13 @@
+# Dataset, termasuk MIMIC dan E2E test
+/01_Dataset/
+
+# Output training
+/02_Training/checkpoints/
+/02_Training/logs/
+
+# Arsip duplikat dari folder notebooks
+/02_Training/notebooks/ppg.csv
+/02_Training/notebooks/PPGDataset.h
+/02_Training/notebooks/notebooks.zip
+
+/04_ESP32/Oled LED/include/PPGDataset.h

@@ -1,0 +1,8 @@
+{
+  "selected_model": "21_dual_cross",
+  "source_checkpoint": "/Volumes/Midasforce Exte/S3/First Semester/FAIOT/Arrythmia Dataset/MIMIC_Preprocessed_Aligned/cnn_transformer_ablation_beataware_w1024_v20_22/models/21_dual_cross_best_ecg.keras",
+  "split_signature": "b70a87f2e3fe834cefea",
+  "selection_basis": "prespecified validation criteria",
+  "test_run": false,
+  "timestamp_utc": "2026-12-10T09:50:33.663305+00:00"
+}

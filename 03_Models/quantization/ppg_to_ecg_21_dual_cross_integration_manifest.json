@@ -1,0 +1,60 @@
+{
+  "model_name": "21_dual_cross",
+  "model_role": "PPG_to_ECG_reconstruction_on_mobile",
+  "source_notebook": "20_22_MIMIC_SQI1_CNN_Transformer_Ablation_Fusion_BeatLoss.ipynb",
+  "dataset": "MIMIC-III-Ext-PPG SQI=1 aligned, record-wise",
+  "source_checkpoint": "/Volumes/Midasforce Exte/S3/First Semester/FAIOT/Arrythmia Dataset/MIMIC_Preprocessed_Aligned/cnn_transformer_ablation_beataware_w1024_v20_22/models/21_dual_cross_best_ecg.keras",
+  "source_checkpoint_sha256": "897e1b8ec1677a4cda7ea719e0e244f091b6c0e45393d63c50f82aa7414a3561",
+  "signature": "b70a87f2e3fe834cefea",
+  "sampling_rate_hz": 125,
+  "window_samples": 1024,
+  "hop_samples": 125,
+  "initial_context_s": 8.192,
+  "hop_s": 1.0,
+  "input_shape": [
+    1,
+    1024,
+    1
+  ],
+  "output_shape": [
+    1,
+    1024,
+    1
+  ],
+  "training_input_normalization": "per-window PPG z-score: (x-mean)/(std+1e-6)",
+  "output_units": "standardized ECG target, NOT physical mV",
+  "target_ecg_train_mean": -6.586073557422959e-05,
+  "target_ecg_train_std": 0.99855926710493,
+  "ecg_reference_alignment": "OFFLINE aligned using ECG; live synchronization not validated",
+  "split_limitation": "record-wise; patient overlap possible",
+  "model_output": "estimated ECG only; not diagnostic or calibrated ECG",
+  "files": [
+    {
+      "variant": "float32",
+      "path": "/Volumes/Midasforce Exte/S3/First Semester/FAIOT/PPG_Edge_Autoencoder/03_Models/tflite/ppg_to_ecg_21_dual_cross_w1024_float32.tflite",
+      "size_bytes": 741920,
+      "flex_required": false
+    },
+    {
+      "variant": "dynamic",
+      "path": "/Volumes/Midasforce Exte/S3/First Semester/FAIOT/PPG_Edge_Autoencoder/03_Models/tflite/ppg_to_ecg_21_dual_cross_w1024_dynamic.tflite",
+      "size_bytes": 309704,
+      "flex_required": false
+    },
+    {
+      "variant": "float16",
+      "path": "/Volumes/Midasforce Exte/S3/First Semester/FAIOT/PPG_Edge_Autoencoder/03_Models/tflite/ppg_to_ecg_21_dual_cross_w1024_float16.tflite",
+      "size_bytes": 437088,
+      "flex_required": false
+    },
+    {
+      "variant": "full_int8",
+      "path": "/Volumes/Midasforce Exte/S3/First Semester/FAIOT/PPG_Edge_Autoencoder/03_Models/tflite/ppg_to_ecg_21_dual_cross_w1024_full_int8.tflite",
+      "size_bytes": 317488,
+      "flex_required": false
+    }
+  ],
+  "flutter_inference_note": "Use TFLite runtime with matching built-in ops; int8 quantization requires exact scale/zero-point and float dequantization.",
+  "esp32_note": "This Transformer/CNN ECG model is intended for mobile, not confirmed TFLite Micro compatible.",
+  "clinical_note": "Do not infer validated arrhythmia diagnosis from the reconstructed waveform without independent classifier validation."
+}
